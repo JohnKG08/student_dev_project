@@ -1,0 +1,5 @@
+1. J'ai créé le dossier student-dev-project.
+2. J'ai initialisé Git avec git init.
+3. J'ai ajouté le fichier index.html avec une structure simple.
+4. J'ai écrit ce journal pour documenter mes étapes.
+5. J'ai rencontré une difficulté pour bien comprendre les commits, mais j'ai réussi après quelques essais.
